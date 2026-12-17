@@ -1,4 +1,4 @@
-# FELROON
+# NERDI
 
 Baixe o instalador na aba **Releases** (lado direito desta página).
 
